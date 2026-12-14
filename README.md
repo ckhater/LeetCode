@@ -12,6 +12,7 @@
 | [0007-reverse-integer](https://github.com/ckhater/LeetCode/tree/master/0007-reverse-integer) |
 | [0013-roman-to-integer](https://github.com/ckhater/LeetCode/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/ckhater/LeetCode/tree/master/0069-sqrtx) |
+| [1013-fibonacci-number](https://github.com/ckhater/LeetCode/tree/master/1013-fibonacci-number) |
 | [3625-stone-removal-game](https://github.com/ckhater/LeetCode/tree/master/3625-stone-removal-game) |
 ## String
 |  |
@@ -37,6 +38,7 @@
 |  |
 | ------- |
 | [0118-pascals-triangle](https://github.com/ckhater/LeetCode/tree/master/0118-pascals-triangle) |
+| [1013-fibonacci-number](https://github.com/ckhater/LeetCode/tree/master/1013-fibonacci-number) |
 ## Counting
 |  |
 | ------- |
@@ -53,4 +55,12 @@
 |  |
 | ------- |
 | [3625-stone-removal-game](https://github.com/ckhater/LeetCode/tree/master/3625-stone-removal-game) |
+## Recursion
+|  |
+| ------- |
+| [1013-fibonacci-number](https://github.com/ckhater/LeetCode/tree/master/1013-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [1013-fibonacci-number](https://github.com/ckhater/LeetCode/tree/master/1013-fibonacci-number) |
 <!---LeetCode Topics End-->
