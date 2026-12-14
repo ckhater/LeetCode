@@ -9,6 +9,7 @@
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/ckhater/LeetCode/tree/master/0007-reverse-integer) |
 | [0013-roman-to-integer](https://github.com/ckhater/LeetCode/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/ckhater/LeetCode/tree/master/0069-sqrtx) |
 | [3625-stone-removal-game](https://github.com/ckhater/LeetCode/tree/master/3625-stone-removal-game) |
