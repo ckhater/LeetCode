@@ -9,6 +9,7 @@
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/ckhater/LeetCode/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/ckhater/LeetCode/tree/master/0007-reverse-integer) |
 | [0013-roman-to-integer](https://github.com/ckhater/LeetCode/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/ckhater/LeetCode/tree/master/0069-sqrtx) |
@@ -66,6 +67,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/ckhater/LeetCode/tree/master/0002-add-two-numbers) |
 | [0224-basic-calculator](https://github.com/ckhater/LeetCode/tree/master/0224-basic-calculator) |
 | [1013-fibonacci-number](https://github.com/ckhater/LeetCode/tree/master/1013-fibonacci-number) |
 ## Memoization
@@ -85,4 +87,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/ckhater/LeetCode/tree/master/0319-bulb-switcher) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/ckhater/LeetCode/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
