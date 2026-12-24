@@ -14,6 +14,7 @@
 | [0069-sqrtx](https://github.com/ckhater/LeetCode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/ckhater/LeetCode/tree/master/0070-climbing-stairs) |
 | [0224-basic-calculator](https://github.com/ckhater/LeetCode/tree/master/0224-basic-calculator) |
+| [0319-bulb-switcher](https://github.com/ckhater/LeetCode/tree/master/0319-bulb-switcher) |
 | [1013-fibonacci-number](https://github.com/ckhater/LeetCode/tree/master/1013-fibonacci-number) |
 | [3625-stone-removal-game](https://github.com/ckhater/LeetCode/tree/master/3625-stone-removal-game) |
 ## String
@@ -80,4 +81,8 @@
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/ckhater/LeetCode/tree/master/0225-implement-stack-using-queues) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/ckhater/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
