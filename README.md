@@ -16,6 +16,7 @@
 | [0070-climbing-stairs](https://github.com/ckhater/LeetCode/tree/master/0070-climbing-stairs) |
 | [0224-basic-calculator](https://github.com/ckhater/LeetCode/tree/master/0224-basic-calculator) |
 | [0319-bulb-switcher](https://github.com/ckhater/LeetCode/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/ckhater/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [1013-fibonacci-number](https://github.com/ckhater/LeetCode/tree/master/1013-fibonacci-number) |
 | [3625-stone-removal-game](https://github.com/ckhater/LeetCode/tree/master/3625-stone-removal-game) |
 ## String
@@ -91,4 +92,16 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/ckhater/LeetCode/tree/master/0002-add-two-numbers) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/ckhater/LeetCode/tree/master/0672-bulb-switcher-ii) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/ckhater/LeetCode/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/ckhater/LeetCode/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
