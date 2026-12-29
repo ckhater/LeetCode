@@ -36,6 +36,7 @@
 | ------- |
 | [0014-longest-common-prefix](https://github.com/ckhater/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0118-pascals-triangle](https://github.com/ckhater/LeetCode/tree/master/0118-pascals-triangle) |
+| [0136-single-number](https://github.com/ckhater/LeetCode/tree/master/0136-single-number) |
 | [3418-count-pairs-that-form-a-complete-day-ii](https://github.com/ckhater/LeetCode/tree/master/3418-count-pairs-that-form-a-complete-day-ii) |
 ## Trie
 |  |
@@ -95,6 +96,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/ckhater/LeetCode/tree/master/0136-single-number) |
 | [0672-bulb-switcher-ii](https://github.com/ckhater/LeetCode/tree/master/0672-bulb-switcher-ii) |
 ## Depth-First Search
 |  |
