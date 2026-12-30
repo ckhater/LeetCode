@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/ckhater/LeetCode/tree/master/0013-roman-to-integer) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/ckhater/LeetCode/tree/master/2163-kth-distinct-string-in-an-array) |
 | [3418-count-pairs-that-form-a-complete-day-ii](https://github.com/ckhater/LeetCode/tree/master/3418-count-pairs-that-form-a-complete-day-ii) |
 ## Math
 |  |
@@ -27,6 +28,7 @@
 | [0014-longest-common-prefix](https://github.com/ckhater/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/ckhater/LeetCode/tree/master/0020-valid-parentheses) |
 | [0224-basic-calculator](https://github.com/ckhater/LeetCode/tree/master/0224-basic-calculator) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/ckhater/LeetCode/tree/master/2163-kth-distinct-string-in-an-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -37,6 +39,7 @@
 | [0014-longest-common-prefix](https://github.com/ckhater/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0118-pascals-triangle](https://github.com/ckhater/LeetCode/tree/master/0118-pascals-triangle) |
 | [0136-single-number](https://github.com/ckhater/LeetCode/tree/master/0136-single-number) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/ckhater/LeetCode/tree/master/2163-kth-distinct-string-in-an-array) |
 | [3418-count-pairs-that-form-a-complete-day-ii](https://github.com/ckhater/LeetCode/tree/master/3418-count-pairs-that-form-a-complete-day-ii) |
 ## Trie
 |  |
@@ -51,6 +54,7 @@
 ## Counting
 |  |
 | ------- |
+| [2163-kth-distinct-string-in-an-array](https://github.com/ckhater/LeetCode/tree/master/2163-kth-distinct-string-in-an-array) |
 | [3418-count-pairs-that-form-a-complete-day-ii](https://github.com/ckhater/LeetCode/tree/master/3418-count-pairs-that-form-a-complete-day-ii) |
 ## Stack
 |  |
