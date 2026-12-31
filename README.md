@@ -110,4 +110,8 @@
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/ckhater/LeetCode/tree/master/0672-bulb-switcher-ii) |
+## Graph Theory
+|  |
+| ------- |
+| [1916-find-center-of-star-graph](https://github.com/ckhater/LeetCode/tree/master/1916-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
